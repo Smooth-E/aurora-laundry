@@ -227,7 +227,7 @@
     <message>
         <location filename="../qml/pages/MainPage.qml" line="56"/>
         <source>New batch</source>
-        <translation>Новый отправка</translation>
+        <translation>Новая отправка</translation>
     </message>
     <message>
         <location filename="../qml/pages/MainPage.qml" line="77"/>
