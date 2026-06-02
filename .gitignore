@@ -11,5 +11,5 @@ icon-src/raw
 test
 dist/packages
 
-:Zone.Identifier
+*:Zone.Identifier
 vendor*
