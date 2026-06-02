@@ -1,11 +1,13 @@
 # This file is part of harbour-laundry.
 # SPDX-FileCopyrightText: 2019-2023 Mirian Margiani
+# SPDX-FileCopyrightText: 2026 Smooth-E
 # SPDX-License-Identifier: GPL-3.0-or-later
+
 [Desktop Entry]
 Type=Application
 X-Nemo-Application-Type=silica-qt5
-Icon=harbour-laundry
-Exec=harbour-laundry
+Icon=moe.smoothie.laundry
+Exec=moe.smoothie.laundry
 Name=Laundry List
 
 # TRANSLATORS
@@ -15,12 +17,9 @@ Name=Laundry List
 # should be the limit. If your language uses a different script than Latin,
 # please test it before submitting your translation.
 Name[de]=Wäscheliste
+Name[ru]=Большая стирка
 
-[X-Sailjail]
+[X-Application]
 Permissions=
-OrganizationName=harbour-laundry
-ApplicationName=harbour-laundry
-
-[X-HarbourBackup]
-BackupPathList=.local/share/harbour-laundry/
-BackupConfigList=/apps/harbour-laundry/
+OrganizationName=moe.smoothie
+ApplicationName=laundry

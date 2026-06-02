@@ -2,9 +2,10 @@
  * This file asks for your support.
  * SPDX-License-Identifier: GPL-3.0-or-later
  * SPDX-FileCopyrightText: 2024-2025 Mirian Margiani
+ * SPDX-FileCopyrightText: 2026 Smooth-E
  */
 
-import QtQuick 2.0
+import QtQuick 2.6
 import Opal.SupportMe 1.0
 
 SupportDialog {
@@ -16,12 +17,19 @@ SupportDialog {
         link: "https://liberapay.com/ichthyosaurus"
     }
 
+    // SupportAction {
+    //     icon: SupportIcon.Weblate
+    //     title: qsTr("Translate on %1").arg("Weblate")
+    //     description: qsTr("Help with translating this app in as many " +
+    //                       "languages as possible.")
+    //     link: "https://hosted.weblate.org/projects/harbour-laundry"
+    // }
+
     SupportAction {
-        icon: SupportIcon.Weblate
-        title: qsTr("Translate on %1").arg("Weblate")
-        description: qsTr("Help with translating this app in as many " +
-                          "languages as possible.")
-        link: "https://hosted.weblate.org/projects/harbour-laundry"
+        icon: Qt.resolvedUrl("./images/boosty.png")
+        title: qsTr("Support port maintainer")
+        description: qsTr("Support Aurora OS port maintainer by donating through Boosty.")
+        link: "https://boosty.to/smooth-e/donate"
     }
 
     SupportAction {
@@ -29,7 +37,7 @@ SupportDialog {
         title: qsTr("Develop on %1").arg("GitHub")
         description: qsTr("Support with maintenance and packaging, " +
                           "write code, or provide valuable bug reports.")
-        link: "https://codeberg.org/ichthyosaurus/harbour-laundry"
+        link: "https://github.com/Smooth-E/aurora-laundry"
     }
 
     DetailsDrawer {
