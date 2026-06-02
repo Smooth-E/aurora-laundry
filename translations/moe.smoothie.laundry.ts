@@ -563,7 +563,7 @@
     </message>
     <message>
         <location filename="../qml/moe.smoothie.laundry.qml" line="21"/>
-        <source>d M yyyy</source>
+        <source>d MMM yyyy</source>
         <translation type="unfinished"></translation>
     </message>
 </context>

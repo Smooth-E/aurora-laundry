@@ -18,7 +18,7 @@ ApplicationWindow {
     id: main
     readonly property string appName: qsTr("Laundry")
 
-    readonly property string dateFormat: qsTr("d M yyyy")
+    readonly property string dateFormat: qsTr("d MMM yyyy")
     readonly property alias dataModel: _sortedModel
     readonly property alias rawModel: _sourceModel
     readonly property string currentFilter: _sortedModel.currentFilter

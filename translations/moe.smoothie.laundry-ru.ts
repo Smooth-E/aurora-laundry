@@ -577,8 +577,8 @@
     </message>
     <message>
         <location filename="../qml/moe.smoothie.laundry.qml" line="21"/>
-        <source>d M yyyy</source>
-        <translation>d M yyyy</translation>
+        <source>d MMM yyyy</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 </TS>
