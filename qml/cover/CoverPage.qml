@@ -117,7 +117,8 @@ CoverBackground {
         enabled: coverListView.count > 0
 
         CoverAction {
-            iconSource: "../images/icon-cover-mark-ok.png"
+            iconSource: "image://theme/icon-cover-new"
+
             onTriggered: {
                 var item = coverListView.model.get(0)
 
@@ -132,7 +133,8 @@ CoverBackground {
         }
 
         CoverAction {
-            iconSource: "image://theme/icon-cover-cancel"
+            iconSource: "image://theme/icon-cover-location"
+            
             onTriggered: {
                 var item = coverListView.model.get(0)
                 main.rawModel.setProperty(coverListView.model.mapToSource(0), "missing", !item['missing'])
