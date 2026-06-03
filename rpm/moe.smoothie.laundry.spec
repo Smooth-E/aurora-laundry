@@ -13,7 +13,7 @@ Name:       moe.smoothie.laundry
 %define _buildhost Aurora Build Engine
 
 Summary:    Большая стирка
-Version:    1.0.1
+Version:    1.0.1.1
 Release:    1
 Group:      Applications/Productivity
 License:    GPL-3.0-or-later

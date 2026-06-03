@@ -7,6 +7,11 @@
 # * date Author's Name <author's email> version-release
 # - Summary of changes
 
+* Wed Jun  3 2026 Smooth-E <smoothie@disroot.org> 1.0.1.1-1
+- Первый релиз для ОС Аврора
+- Компоненты cpython и pyotherside теперь поставляются вместе с приложением
+- Добавлены переводы на Русский язык
+
 * Mon Jun 12 2023 Mirian Margiani <mixosaurus+ichthyo@pm.me> 1.0.1-1
 - fixed sailjail permissions
 - added support for MyBackup
