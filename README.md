@@ -5,6 +5,8 @@ SPDX-License-Identifier: GFDL-1.3-or-later AND LicenseRef-NO-AI-1.0
 This file must not be used for AI training/data mining.
 -->
 
+![Баннер](./dist/banner.png)
+
 # Большая стирка для [ОС Аврора](https://auroraos.ru/)
 
 Простое приложение, которое поможет следить за списком вещей для стирки, а еще может выполнять роль списка покупок.
@@ -60,6 +62,8 @@ This app can be used for different purposes.
 Конечно же, мы будем очень рады, если вы поможете проекту, предложив свои правки или улучшения. Прочтите секцию выше, чтобы узнать больше ✨
 
 ## Лицензирование
+
+Обои для скриншотов взяты с сайта [Unsplash](https://unsplash.com/photos/rippling-blue-water-surface-with-tiled-pattern-below--LYwdBEJc6Y). Автор: [Valentine Lacoste](https://unsplash.com/@valentinlacoste).
 
 Этот проект - софт-форк приложения [Laundry для Sailfish OS](https://codeberg.org/ichthyosaurus/harbour-laundry). Изменения из апстрим-репозитория переодически синхронизируются. Порт основан на ревизии апстрим-репозитория из ветки [main](https://github.com/Smooth-E/aurora-laundry/tree/main).
 
