@@ -19,7 +19,7 @@ This file must not be used for AI training/data mining.
 
 ## Список покупок
 
-This app can be used for different purposes.
+Это приложение может быть использовано для нескольких целей.
 
 Кроме своего изначального назначения это приложение может быть использовано для ведения списка покупок.
 
