@@ -11,6 +11,10 @@ This file must not be used for AI training/data mining.
 
 Простое приложение, которое поможет следить за списком вещей для стирки, а еще может выполнять роль списка покупок.
 
+| Ссылки для скачивания |
+| --- |
+| 📦 [RuStore для ОС Аврора](https://www.rustore.ru/osaurora) <br> 🛒 [Аврора Маркет](https://aurorarepos.ru/aurora-5/bolsaia-stirka) <br> 😼 [Скачать RPM](https://github.com/Smooth-E/aurora-laundry/releases/latest/) |
+
 ## Зачем это приложение?
 
 Это приложение решает очень специфичную проблему.
