@@ -13,11 +13,11 @@ Name:       moe.smoothie.laundry
 %define _buildhost Aurora Build Engine
 
 Summary:    Большая стирка
-Version:    1.0.1.1
+Version:    1.0.1.2
 Release:    1
 Group:      Applications/Productivity
 License:    GPL-3.0-or-later
-URL:        https://github.com/Smooth-E/harbour-laundry
+URL:        https://github.com/salty-smoothie/aurora-laundry
 Source0:    %{name}-%{version}.tar.bz2
 Requires:   sailfishsilica-qt5 >= 0.10.9
 Requires:   qt5-qtdeclarative-import-xmllistmodel

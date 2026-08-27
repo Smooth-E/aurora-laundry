@@ -13,7 +13,7 @@ This file must not be used for AI training/data mining.
 
 | Ссылки для скачивания |
 | --- |
-| 📦 [RuStore для ОС Аврора](https://www.rustore.ru/osaurora) <br> 🛒 [Аврора Маркет](https://aurorarepos.ru/aurora-5/bolsaia-stirka) <br> 😼 [Скачать RPM](https://github.com/Smooth-E/aurora-laundry/releases/latest/) |
+| 📦 [RuStore для ОС Аврора](https://www.rustore.ru/osaurora) <br> 🛒 [Аврора Маркет](https://aurorarepos.ru/aurora-5/bolsaia-stirka) <br> 😼 [Скачать RPM](https://github.com/salty-smoothie/aurora-laundry/releases/latest/) |
 
 ## Зачем это приложение?
 
@@ -33,7 +33,7 @@ This file must not be used for AI training/data mining.
 
 ## Поддержать проект
 
-Если у вас есть какие-то вопросы, предложения или вы столкнулись с проблемой при использовании приложения на ОС Аврора, пожалуйста, оставляйте свои комментарии в [трекере GitHub Issues этого репозитория](https://github.com/Smooth-E/aurora-laundry/issues).
+Если у вас есть какие-то вопросы, предложения или вы столкнулись с проблемой при использовании приложения на ОС Аврора, пожалуйста, оставляйте свои комментарии в [трекере GitHub Issues этого репозитория](https://github.com/salty-smoothie/aurora-laundry/issues).
 
 ## Сборка и предложение изменений
 
@@ -43,7 +43,7 @@ This file must not be used for AI training/data mining.
 
 1. Клонируйте этот репозиторий
    ```sh
-   git clone --recurse-submodules https://github.com/Smooth-E/aurora-laundry
+   git clone --recurse-submodules https://github.com/salty-smoothie/aurora-laundry
    ```
 2. Примените необходимые патчи:
    ```sh
@@ -69,13 +69,15 @@ This file must not be used for AI training/data mining.
 
 Обои для скриншотов взяты с сайта [Unsplash](https://unsplash.com/photos/rippling-blue-water-surface-with-tiled-pattern-below--LYwdBEJc6Y). Автор: [Valentine Lacoste](https://unsplash.com/@valentinlacoste).
 
-Этот проект - софт-форк приложения [Laundry для Sailfish OS](https://codeberg.org/ichthyosaurus/harbour-laundry). Изменения из апстрим-репозитория переодически синхронизируются. Порт основан на ревизии апстрим-репозитория из ветки [main](https://github.com/Smooth-E/aurora-laundry/tree/main).
+Этот проект - софт-форк приложения [Laundry для Sailfish OS](https://codeberg.org/ichthyosaurus/harbour-laundry). Изменения из апстрим-репозитория переодически синхронизируются. Порт основан на ревизии апстрим-репозитория из ветки [main](https://github.com/salty-smoothie/aurora-laundry/tree/main).
 
 - Copyright (C) 2023-2026 Mirian Margiani
 - Copyright (C) 2026 Smooth-E
 
 Большая стирка - свободное программное обеспечение, которое распространяется под лицензией 
 [GNU General Public License v3 (or later)](https://spdx.org/licenses/GPL-3.0-or-later.html).
-Исходный код доступен [на Github](https://github.com/Smooth-E/aurora-laundry).
+Исходный код доступен [на Github](https://github.com/salty-smoothie/aurora-laundry).
 Вся сопутствующая документация распространяется под лицензией 
 [GNU Free Documentation License v1.3 (or later)](https://spdx.org/licenses/GFDL-1.3-or-later.html).
+
+Материалы в этом репозитории запрещено использовать в разработке технологий ИИ и LLM.

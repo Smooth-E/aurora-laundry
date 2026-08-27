@@ -7,6 +7,9 @@
 # * date Author's Name <author's email> version-release
 # - Summary of changes
 
+* Thu Aug 27 2026 Smooth-E <smoothie@disroot.org> 1.0.1.2-1
+- Изменены ссылки на исходный код приложения
+
 * Wed Jun  3 2026 Smooth-E <smoothie@disroot.org> 1.0.1.1-1
 - Первый релиз для ОС Аврора
 - Компоненты cpython и pyotherside теперь поставляются вместе с приложением

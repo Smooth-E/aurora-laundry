@@ -27,7 +27,7 @@ A.AboutPageBase {
     appVersion: APP_VERSION
     appRelease: APP_RELEASE
 
-    sourcesUrl: "https://github.com/Smooth-E/aurora-laundry"
+    sourcesUrl: "https://github.com/salty-smoothie/aurora-laundry"
     // homepageUrl: "https://forum.sailfishos.org/t/apps-by-ichthyosaurus/15753"
     // translationsUrl: "https://hosted.weblate.org/projects/%1".arg(Qt.application.name)
     changelogList: Qt.resolvedUrl("../Changelog.qml")

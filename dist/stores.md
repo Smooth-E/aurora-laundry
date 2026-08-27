@@ -13,4 +13,4 @@
 Кроме своего изначального назначения это приложение может быть использовано для ведения списка покупок.
 
 🔗 Исходный код и поддержка:
-https://github.com/Smooth-E/aurora-laundry
+https://github.com/salty-smoothie/aurora-laundry
